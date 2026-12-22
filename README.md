@@ -22,11 +22,8 @@ A privacy layer for the [Helium](https://github.com/imputnet/helium) browser: of
 >
 > A real Helium build with Hillium compiled in is planned in the [roadmap](docs/roadmap.md).
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/hillium](https://gitguy268.github.io/hillium/) · [hillium.vercel.app](https://hillium.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer.
@@ -47,7 +44,6 @@ A privacy layer for the [Helium](https://github.com/imputnet/helium) browser: of
    ```
 
 4. **Quit** by closing the window. To use the extension in Helium instead, follow the Install section below.
-<!-- run-steps:end -->
 
 ## Hillium Browser
 
